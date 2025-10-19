@@ -1,0 +1,26 @@
+numpy---it is a powerful python library---collection of modules ---used to perform mathetical operation fast on arrays
+----write in c --because its fastt
+
+#two properties are there:
+1.scalar
+2.vector
+3.contigous memory
+4.fixed datatype
+5.multi threading
+
+
+module:python file containing variables,functions,classes,methods
+there are in three types
+1.predefined/built in---comes with python by default
+2.user-defined/custom---
+3.third party
+
+pip---pip installs packages(package manager for python)
+
+list---hetorogenous---they are stored in the form of reference
+arrays--homogenous---a collection of elements but the elemts are of same data types
+stack---one by one collection
+heap---it is in dump like group of elements 
+example--In list we can take diff values like int,hello,True
+
+#used
